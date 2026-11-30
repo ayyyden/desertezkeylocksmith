@@ -7,7 +7,7 @@ export const site = {
   url: 'https://desertezkeylocksmith.com',
 
   // TODO: your business phone, e.g. '(760) 555-1234'. Every call and text button uses it.
-  phone: '',
+  phone: '(760) 766-2068',
   // TODO: business email for the contact page (optional).
   email: '',
   // TODO: California BSIS locksmith company license, e.g. 'LCO 7123'. State law requires it on advertising.
