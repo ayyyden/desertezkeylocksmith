@@ -68,7 +68,7 @@ export function route(current = null, linkTo = (c) => `/${c.slug}/`) {
 export const steps = (list) => `<ol class="steps">${list.map(([t, d]) => `<li><h3>${esc(t)}</h3><p>${esc(d)}</p></li>`).join('')}</ol>`;
 
 export const promises = () => `<ul class="promises">
-  <li>${icon.tag}<div><strong>Price before we drive out</strong><span>You hear the price on the phone. Nothing is added without your OK.</span></div></li>
+  <li>${icon.tag}<div><strong>Free estimate on site</strong><span>We look at the job first and start only once you say yes. Nothing is added without your OK.</span></div></li>
   <li>${icon.tool}<div><strong>Least damage first</strong><span>We pick and bypass before we ever drill, and tell you first if we must.</span></div></li>
   <li>${icon.id}<div><strong>ID check, every time</strong><span>We only open what’s yours. It protects you as much as anyone.</span></div></li>
   <li>${icon.shield}<div><strong>${site.warrantyDays}-day workmanship warranty</strong><span>If something we did isn’t right, we come back and fix it.</span></div></li>
@@ -105,7 +105,7 @@ export const ctaBand = (line = 'Locked out, lost a key, or need a lock changed?'
   <div class="wrap cta-grid">
     <div>
       <h2 id="cta-h" class="h2">${esc(line)}</h2>
-      <p>Call or text and tell us what’s going on. You get a price before we drive out.</p>
+      <p>Call or text and tell us what’s going on. You get a free estimate on site before any work starts.</p>
       ${statusLine()}
     </div>
     ${callButtons(true)}

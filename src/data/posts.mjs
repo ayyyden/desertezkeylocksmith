@@ -36,7 +36,7 @@ When you call, tell us:
 - The year, make and model
 - Whether the keys are visible inside or lost
 
-You’ll get a price on the phone before we drive out. When we arrive, we’ll ask for ID and, once the door is open, the registration or insurance card. That check protects you too.
+When we arrive, you get a free estimate before any work starts. We’ll also ask for ID and, once the door is open, the registration or insurance card. That check protects you too.
 
 ## How we open it without damage
 

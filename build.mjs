@@ -76,20 +76,10 @@ ${picker()}
     <h2 id="how-h" class="h2">How a call with us goes</h2>
     ${steps([
       ['Call or text', 'Tell us what’s locked and where. For a car, the year, make and model.'],
-      ['Get the price first', 'You hear the full price before we drive out. No surprises at the door.'],
-      ['We come to you', 'A van stocked with keys, locks, a key machine and programmers. We check ID, then get to work.'],
+      ['We come to you', 'A van stocked with keys, locks, a key machine and programmers.'],
+      ['Free estimate on site', 'We check ID, look at the job and tell you exactly what it takes. Work starts only once you say yes.'],
       ['Done and tested', 'Every lock and key is tested in front of you before we leave.'],
     ])}
-  </div>
-</section>
-<section class="section why" aria-labelledby="why-h">
-  <div class="wrap why-grid">
-    <figure class="why-photo">${img('handover', 'Locksmith handing new house keys to a smiling couple at their desert home', { sizes: '(min-width: 1000px) 42vw, 100vw' })}</figure>
-    <div>
-      <h2 id="why-h" class="h2">Straight answers, careful work</h2>
-      <p>Most locksmith calls happen on a bad day. We keep it simple: a real price on the phone, a careful opening that doesn’t wreck your door or car, and honest advice, like when a $3 battery or a rekey will do instead of a new lock.</p>
-      ${promises()}
-    </div>
   </div>
 </section>
 <section class="section area" aria-labelledby="area-h">
@@ -125,7 +115,7 @@ ${ctaBand()}`;
   emit('/', page({
     path: '/', bodyClass: 'is-home',
     title: 'Desert EZ Key Locksmith | Mobile Locksmith in the Coachella Valley',
-    description: 'Mobile locksmith from Desert Hot Springs to Coachella. Car and house lockouts, lost car keys, spare keys and fobs, rekeys and new locks. Price before we drive out.',
+    description: 'Mobile locksmith from Desert Hot Springs to Coachella. Car and house lockouts, lost car keys, spare keys and fobs, rekeys and new locks. Free estimate on site.',
     body, ld: [faqLd(generalFaqs)],
   }), { priority: 1 });
 }
@@ -181,7 +171,7 @@ ${ctaBand()}`;
     provider: { '@id': `${site.url}/#business` }, areaServed: cities.map((c) => ({ '@type': 'City', name: `${c.name}, CA` })),
     description: s.intro[0], url: `${site.url}/services/${s.slug}/`,
   }];
-  emit(`/services/${s.slug}/`, page({ path: `/services/${s.slug}/`, title: `${s.title} | Coachella Valley | Desert EZ Key`, description: clip(`${s.short} Mobile ${s.name.toLowerCase()} from Desert Hot Springs to Coachella. Price on the phone before we drive out.`), body, ld, image: s.image }), { priority: 0.8 });
+  emit(`/services/${s.slug}/`, page({ path: `/services/${s.slug}/`, title: `${s.title} | Coachella Valley | Desert EZ Key`, description: clip(`${s.short} Mobile ${s.name.toLowerCase()} from Desert Hot Springs to Coachella. Free estimate on site.`), body, ld, image: s.image }), { priority: 0.8 });
 }
 
 function relatedBlock(s, c) {
@@ -338,10 +328,10 @@ function about() {
   const body = `${pageHead({ h1: 'About Desert EZ Key Locksmith', lead: ['We’re a local, mobile locksmith based in the Coachella Valley. One van, stocked with the keys, locks, key machines and programmers to finish most jobs on the first visit, wherever you are between Desert Hot Springs and Coachella.'], image: 'hero-van', alt: 'Desert EZ Key work van with key cutting machine and key blanks', crumbItems: items })}
 <section class="section"><div class="wrap narrow prose">
   <h2 class="h2">Why “EZ”</h2>
-  <p>Because getting help with a lock should be easy. You call or text, you get a real price before we drive out, and we show up with what’s needed. When a cheaper fix will do, like a fob battery, a rekey instead of new locks, or a strike plate adjustment instead of a new deadbolt, we tell you.</p>
+  <p>Because getting help with a lock should be easy. You call or text, we show up with what’s needed, and you get a free estimate on site before any work starts. When a cheaper fix will do, like a fob battery, a rekey instead of new locks, or a strike plate adjustment instead of a new deadbolt, we tell you.</p>
   <h2 class="h2">What we won’t do</h2>
   <ul>
-    <li>Quote a low price on the phone and add fees at the door</li>
+    <li>Start work before you’ve agreed to the estimate, or add fees afterwards</li>
     <li>Drill a lock that can be picked</li>
     <li>Open anything without checking it belongs to you</li>
     <li>Sell you hardware you don’t need</li>
@@ -352,7 +342,7 @@ function about() {
 ${promisesSection()}
 <section class="section area"><div class="wrap"><h2 class="h2">Where we work</h2>${route()}</div></section>
 ${ctaBand()}`;
-  emit('/about/', page({ path: '/about/', title: 'About Us | Desert EZ Key Locksmith, Coachella Valley', description: 'A local mobile locksmith serving the Coachella Valley from Desert Hot Springs to Coachella. Real prices before we drive out, careful work, and ID checks every time.', body, ld: [crumbLd(items)] }), { priority: 0.5 });
+  emit('/about/', page({ path: '/about/', title: 'About Us | Desert EZ Key Locksmith, Coachella Valley', description: 'A local mobile locksmith serving the Coachella Valley from Desert Hot Springs to Coachella. Free estimates on site, careful work, and ID checks every time.', body, ld: [crumbLd(items)] }), { priority: 0.5 });
 }
 
 function contact() {
@@ -360,7 +350,7 @@ function contact() {
   const body = `${crumbs(items)}
 <section class="phead phead--plain"><div class="wrap narrow">
   <h1 class="display">Call or text us</h1>
-  <p class="lede">The fastest way to get help is a call. Texting works too, and a photo of the lock or key helps us give you an exact price.</p>
+  <p class="lede">The fastest way to get help is a call. Texting works too, and a photo of the lock or key helps us bring the right parts. Estimates are free, on site.</p>
   ${callButtons(true)}
   ${statusLine()}
 </div></section>

@@ -35,7 +35,7 @@ export const carMakes = ['Toyota', 'Honda', 'Ford', 'Chevrolet', 'Nissan', 'Hyun
 // Questions that apply everywhere. City and service pages add their own.
 export const generalFaqs = [
   { q: 'What are your hours?', a: 'We work Sunday to Thursday, 7 AM to 7 PM, and we are closed Friday and Saturday. If you text outside those hours, we answer first thing the next working morning.' },
-  { q: 'Do you give prices over the phone?', a: 'Yes. Tell us what is locked and, for a car, the year, make and model. You get a price before we drive out, and nothing extra is added without your OK.' },
+  { q: 'How does pricing work?', a: 'We give you a free estimate on site. We look at the lock, key or car first, tell you exactly what the job will be, and start only once you say yes. Nothing is added without your OK.' },
   { q: 'Do I need to show ID?', a: 'Yes. Before we open a home, car, business or safe, we check that you live there, own it or are allowed to have it opened. A driver license plus a registration, lease, bill or insurance card usually covers it. It protects you as much as anyone.' },
   { q: 'Which areas do you cover?', a: 'The Coachella Valley from Desert Hot Springs to Coachella: Palm Springs, Cathedral City, Rancho Mirage, Thousand Palms, Palm Desert, Bermuda Dunes, La Quinta, Indio and Coachella, plus Cabazon on the I-10.' },
   { q: 'Is your work guaranteed?', a: 'Our workmanship is warranted for 90 days, and parts carry their maker’s warranty. If something we did isn’t right, call us and we’ll come back.' },

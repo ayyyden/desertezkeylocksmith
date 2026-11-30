@@ -21,7 +21,7 @@ export const services = [
       'No slim jims, no coat hangers, and nothing that scratches paint or tears weatherstrip. Most cars are open within a few minutes of us arriving.',
     ],
     steps: [
-      ['Call or text', 'Tell us where you are and the year, make and model. You get a price before we head out.'],
+      ['Call or text', 'Tell us where you are and the year, make and model. We head out and give you a free estimate on site.'],
       ['We check ID', 'Show a driver license that matches the registration or insurance card. If the papers are inside the car, we check them once the door is open.'],
       ['We open it', 'Wedge and reach tool, or a pick in the door lock. We test the doors and locks before we leave.'],
     ],
@@ -48,7 +48,7 @@ export const services = [
       'Drilling is the last resort, for high-security cylinders or a lock that is already broken, and we tell you before we do it. If it comes to that, we can fit a new lock on the spot.',
     ],
     steps: [
-      ['Call or text', 'Tell us the address and the kind of lock: knob, deadbolt, keypad or smart lock. You get a price first.'],
+      ['Call or text', 'Tell us the address and the kind of lock: knob, deadbolt, keypad or smart lock. You get a free estimate when we arrive.'],
       ['We check that it’s yours', 'Once inside, show ID with the address, or a lease, a utility bill or the owner on the phone.'],
       ['You’re back in', 'We pick or bypass the lock and test it. If you want, we cut a spare key or rekey the lock before we leave.'],
     ],
@@ -75,7 +75,7 @@ export const services = [
       'That works for most transponder keys, flip keys, remote heads and push-to-start smart keys on everyday makes. When you’ve lost every key, we read the cut from the door or ignition lock, so you don’t need the old key to make a new one.',
     ],
     steps: [
-      ['Tell us the car', 'Year, make, model, and whether it’s push-to-start. We check which key fits and give you a price.'],
+      ['Tell us the car', 'Year, make, model, and whether it’s push-to-start. We check which key fits, then give you a free estimate at the car.'],
       ['Proof of ownership', 'Registration, title or insurance card in your name, plus your ID. No proof, no key: that’s the law, and it protects you.'],
       ['Cut and program', 'We cut the key, program it to the car, and test start, locks and remote before we leave.'],
     ],
@@ -85,7 +85,7 @@ export const services = [
     faqs: [
       { q: 'Can you make a key without the original?', a: 'Yes. With all keys lost, we read the cut from the door lock or ignition, cut a new key, then program it to the car.' },
       { q: 'Do you do push-to-start smart keys?', a: 'For most common makes, yes. Some newer European models and a few others need the dealer. Tell us the year, make and model and we’ll say straight away whether we can do it.' },
-      { q: 'Is it cheaper than the dealer?', a: 'Usually, and you skip the tow. We give you a firm price on the phone so you can compare.' },
+      { q: 'Is it cheaper than the dealer?', a: 'Usually, and you skip the tow. We give you a free estimate on site before any work starts, so you can compare.' },
     ],
     related: ['key-fob-programming', 'car-key-duplication', 'ignition-repair'],
   },
@@ -102,7 +102,7 @@ export const services = [
       'We cut standard edge keys and high-security laser-cut keys, and program remote heads and smart keys for most common makes, at your home or work.',
     ],
     steps: [
-      ['Send the details', 'Year, make and model, plus a photo of your key if you can. You get a price before we come.'],
+      ['Send the details', 'Year, make and model, plus a photo of your key if you can. You get a free estimate on site.'],
       ['We copy the key', 'We cut the blade from your key, or from the lock code.'],
       ['We program and test', 'The new key is paired to the car and tested on doors, ignition and remote.'],
     ],
@@ -157,7 +157,7 @@ export const services = [
     ],
     steps: [
       ['Show us the damage', 'A photo of the key, plus the year, make and model.'],
-      ['We pick the fix', 'Shell swap, battery and contacts, recut blade, or extraction. You hear the price first.'],
+      ['We pick the fix', 'Shell swap, battery and contacts, recut blade, or extraction. You get a free estimate before we start.'],
       ['Repair and test', 'We test the remote, the blade and the start before handing it back.'],
     ],
     ready: ['The broken key and all its pieces', 'The car, so we can test it', 'ID and registration'],
