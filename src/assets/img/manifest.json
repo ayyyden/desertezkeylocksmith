@@ -1,0 +1,133 @@
+{
+ "car-lockout": {
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "ratio": 1.5059
+ },
+ "commercial": {
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "ratio": 1.5059
+ },
+ "handover": {
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "ratio": 1.5059
+ },
+ "hero-van": {
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "ratio": 1.5059
+ },
+ "hot-car": {
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "ratio": 1.5059
+ },
+ "house-lockout": {
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "ratio": 1.5059
+ },
+ "ignition-repair": {
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "ratio": 1.5059
+ },
+ "key-cutting": {
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "ratio": 1.5059
+ },
+ "key-fobs": {
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "ratio": 1.5059
+ },
+ "key-programming": {
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "ratio": 1.5059
+ },
+ "key-repair": {
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "ratio": 1.5059
+ },
+ "lock-install": {
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "ratio": 1.5059
+ },
+ "rekey": {
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "ratio": 1.5059
+ },
+ "safe": {
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "ratio": 1.5059
+ },
+ "smart-lock": {
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "ratio": 1.5059
+ },
+ "valley": {
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "ratio": 1.7684
+ },
+ "logo": {
+  "ratio": 2.0784
+ }
+}
