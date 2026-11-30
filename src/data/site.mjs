@@ -29,7 +29,7 @@ export const site = {
   geo: { lat: 33.7586, lng: -116.3647 }, // centre of the service area, for map schema only
 };
 
-export const brands = ['Schlage', 'Kwikset', 'Baldwin', 'Yale', 'Medeco', 'Mul-T-Lock', 'Emtek', 'Weiser', 'Defiant', 'Sargent', 'Master Lock', 'Sentry'];
+export const brands = ['Schlage', 'Kwikset', 'Baldwin', 'Yale', 'Mul-T-Lock', 'Emtek', 'Weiser', 'Defiant', 'Master Lock', 'Sentry'];
 export const carMakes = ['Toyota', 'Honda', 'Ford', 'Chevrolet', 'Nissan', 'Hyundai', 'Kia', 'Jeep', 'Dodge', 'Ram', 'GMC', 'Lexus', 'Subaru', 'Mazda', 'Volkswagen', 'Tesla'];
 
 // Questions that apply everywhere. City and service pages add their own.
